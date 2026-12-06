@@ -10,6 +10,8 @@ Huazhong University of Science and Technology<sup>1</sup> &middot; D-Robotics<su
 
 </div>
 
+**🔥 [Dec. 2026] Faster-WAM has been accepted by AAAI 2027! 🎉🎉🎉**
+
 The key insight behind **Faster-WAM** is that future representations are not merely an auxiliary training signal, but essential inference-time context for robust action prediction under distribution shifts. Guided by this principle, Faster-WAM computes future representations once and selectively reuses them during action denoising, reducing redundant video-action interaction. It achieves state-of-the-art in-distribution performance and robust OOD generalization across simulated and real-world manipulation, while substantially reducing inference latency.
 
 <div align="center">
